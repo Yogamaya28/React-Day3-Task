@@ -1,0 +1,50 @@
+/* ============================================
+   EXTERNAL CSS - src/styles/external.css
+   Method 2 of 5: External CSS File
+   Used by importing into a component: import './external.css'
+   Styles are applied using className prop in JSX.
+   Note: These classes are GLOBAL (not scoped), so
+   class names could clash with other components.
+   ============================================ */
+
+/* Card wrapper for the external CSS demo */
+.ext-card {
+  background: rgba(255, 240, 200, 0.06);
+  border: 1.5px solid rgba(212, 168, 67, 0.35);
+  border-radius: 14px;
+  padding: 20px 24px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ext-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(212, 168, 67, 0.2);
+}
+
+/* Title inside the card */
+.ext-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffe4a0;
+  margin-bottom: 8px;
+}
+
+/* Description text */
+.ext-card-body {
+  font-size: 0.9rem;
+  color: #b89a6a;
+}
+
+/* Colored badge tag */
+.ext-badge {
+  display: inline-block;
+  margin-top: 12px;
+  background: rgba(212, 168, 67, 0.15);
+  color: #f0c050;
+  border: 1px solid rgba(212, 168, 67, 0.4);
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}

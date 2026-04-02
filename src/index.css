@@ -1,0 +1,6 @@
+/* index.css — minimal, App.css handles all styles */
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,45 @@
+/* ThemeButton.module.css */
+/* Exercise 2 — Step 1: Create .base, .light, .dark classes using camelCase */
+
+/* Step 1: .baseButton — shared styles always applied to the button */
+.baseButton {
+  padding: 13px 38px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.4px;
+  margin-top: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.baseButton:hover {
+  transform: scale(1.06) translateY(-2px);
+}
+
+.baseButton:active {
+  transform: scale(0.97);
+}
+
+/* Step 1: .lightMode (camelCase) — warm yellow, applied when theme is 'light' */
+.lightMode {
+  background: linear-gradient(135deg, #fef08a, #fbbf24);
+  color: #78350f;
+  box-shadow: 0 4px 22px rgba(251, 191, 36, 0.5);
+}
+
+.lightMode:hover {
+  box-shadow: 0 8px 30px rgba(251, 191, 36, 0.75);
+}
+
+/* Step 1: .darkMode (camelCase) — deep violet, applied when theme is 'dark' */
+.darkMode {
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+  color: #ddd6fe;
+  box-shadow: 0 4px 22px rgba(124, 58, 237, 0.5);
+}
+
+.darkMode:hover {
+  box-shadow: 0 8px 30px rgba(124, 58, 237, 0.75);
+}

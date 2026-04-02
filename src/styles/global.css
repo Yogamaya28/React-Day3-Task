@@ -1,0 +1,49 @@
+/* ============================================
+   GLOBAL CSS - src/styles/global.css
+   This file is imported ONCE in main.jsx or App.jsx
+   and its styles apply to THE ENTIRE APP automatically.
+   No need to import in every component.
+   Best for: resets, base typography, body background.
+   ============================================ */
+
+/* Base reset - removes default browser spacing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body background - warm dark cream tone */
+body {
+  background-color: #13100a;
+  font-family: 'Segoe UI', Inter, sans-serif;
+  color: #f5e6c8;
+  min-height: 100vh;
+}
+
+/* Global h1 style - applies to ALL h1 tags in the app */
+h1 {
+  color: #ffe4a0;
+  letter-spacing: -1px;
+}
+
+/* Global h2 style - used in section headings */
+h2 {
+  color: #f5d080;
+}
+
+/* Global paragraph color */
+p {
+  color: #c9ab7a;
+  line-height: 1.6;
+}
+
+/* Global code tag style - used for inline code snippets */
+code {
+  font-family: 'Courier New', Courier, monospace;
+  background: rgba(212, 168, 67, 0.1);
+  color: #fbbf24;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.88em;
+}
